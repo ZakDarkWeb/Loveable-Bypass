@@ -2,6 +2,7 @@
   "manifest_version": 3,
   "name": "Lovable By Zak",
   "version": "6.4.5",
+  "author": "Basit",
   "description": "Lovable extension with premium automation and productivity features for lovable.dev.",
   "permissions": [
     "storage",
